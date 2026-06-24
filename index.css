@@ -1,0 +1,85 @@
+body{background-color:rgb(46, 43, 43);}
+h1{width:100%;background-color: rgb(4, 0, 255); color:yellow ; font-family: Helvetica;text-align:center  ;} 
+p{font-family:Helvetica}
+button{border-radius:5px}
+#pokeimagen{position: fixed;}
+#pokeimagen:hover {
+  filter: invert(100%);
+}
+#buscador { 
+ display: flex;
+ background-color: black;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 100px;
+  font-size: 16px;
+  border-radius: 8px;
+  }
+#cc {
+  display: flex;
+  width:100%;
+ margin:10px ; gap:10px
+}
+#contenedor1{gap: 10px 10px;}
+#cartas{display: grid;width:20%; border-style:solid; border-color:black; object-fit: contain; border-radius:10px;}
+.pokemon{display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr ; background-color: black;    /* solo entre columnas */
+row-gap: 3px;       /* solo entre filas */}
+.caja{ grid-column:1/1; background-color: black; font-family: Helvetica; color:white}
+.cajita{grid-column:2/2; margin-top: 50%;}
+
+.im2 {
+  display: none;
+}
+
+.cajita:hover .im1 {
+  display: none;
+}
+
+.cajita:hover .im2 {
+  display: block;
+}
+.botoni{border-radius: 20px; background-color: white; text-transform: uppercase;}
+
+.titre{    background-color: black; border-radius: 15px;}
+.modal {
+  font-family: Arial, Helvetica, sans-serif;
+  display: none;
+    background-image: none;
+    background-size: cover ;
+    background-position: center;
+    grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  align-items: center;
+  justify-content: center;
+  background-color: none;
+  /* e.g. 
+      min-content 1fr min-content
+      100px 1fr max-content
+  */
+
+}
+#contenedor1{background-color: rgb(46, 43, 43);}
+#modalNombre{
+    color: black;
+}
+/* fondo fullscreen */
+.modal.show {
+  display: grid;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  /* grid-template-rows: auto 1fr auto;
+  gap: 20px; */
+
+  padding: 20px;
+  box-sizing: border-box;
+}
+.modal-content{    background-color: none; border-radius: 15px}
+#foto_e{  border-radius: 15px;} 
+#foto_a{border-radius: 15px;} 
+#cerrarModal { position: absolute; top: 10px; right: 15px; font-size: 25px; cursor: pointer; }
